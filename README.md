@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Meta Ads Analytics Dashboard
 
 A Power BI analytics project evaluating Meta Ads (Facebook & Instagram) campaign performance, audience demographics, engagement funnels, and budget efficiency.
@@ -58,3 +59,6 @@ The Power BI semantic model connects four normalized tables in a star/snowflake 
 2. To refresh data from the local CSVs, update the Power Query file paths to point to the `dataset/` folder.
 3. Run `SQL/analysis_queries.sql` against any SQL database loaded with the four `dataset/*.csv` tables to reproduce the core KPIs and breakdowns.
 4. Export screenshots of the **Facebook** and **Instagram** report pages into `screenshots/` if publishing to GitHub.
+=======
+# meta-ads-performance-dashboard
+>>>>>>> e6c1a2072fb2690f235788d62cf6925ff79530cf
